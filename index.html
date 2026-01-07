@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevoU project Day 2</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <p class="text-3xl pb-4 text-blue-500 font-bold pl-6 pt-6 bg-pink-100">Hello World!</p>
+    <hr>
+    <p>Halo, nama saya<br> Dayana</p>
+    <!-- Ini komentar untuk baris pakai ctrl / -->
+    <h1>Ini heading 1</h1>
+    <h2>Ini heading 1</h2>
+    <h3>Ini heading 1</h3>
+    <h4>Ini heading 1</h4>
+    <h5>Ini heading 1</h5>
+    <h6>Ini heading 1</h6>
+    <p>Teks ini ada <b>bold</b>nya, <i>italic</i>nya.</p>
+    <p>Ini tulisan yang ke <sub>bawah</sub> dan ke <sup></p>
+    
+        <h1>Bullet Point</h1>
+    <ul type="disc">
+        <!-- Unordered List -->
+        <li>Item 1 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <!-- list item -->
+        <li>Item 4</li>
+    </ul>
+    <h1>Urutan Angka</h1>
+    <p>Cara menjalankan HTML pakai VsCode</p>
+    <!-- Ordered list -->
+    <ol type="I">
+        <li>Buka VsCodenya</li>
+        <li>Open folder project yang akan di kerjakan</li>
+        <li>Buat file index.html</li>
+        <li>Isi file index.html diawali dengan html:5</li>
+        <li>Jalankan dengan live preview extesion dari Microsoft</li>
+    </ol> 
+    <h1>Tabel</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Company</th>
+                <th>Contact</th>
+                <th>Country</th>
+            </tr> 
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Alfred</td>
+                <td>Abcde@abcd.com</td>
+                <td>Germany</td>
+            </tr>
+            <tr>
+                <td>Budi</td>
+                <td>budi@budi.com</td>
+                <td>Indonesia</td>
+            </tr>
+            <tr>
+                <td>Afni</td>
+                <td>Afni@Afni.com</td>
+                <td>Spanish</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h1>Gambar</h1>
+    <!-- posisinya di folder yang sama dengn project -->
+    <img src="images/download.png" height="300px" alt="Logo RevoU">
+    <hr>
+    <!-- imagenya dri link luar -->
+    <img src="data:image/jpeg;base64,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" alt="Rumah mewah">
+
+    <h1>Ini Link</h1>
+    <p>Ini adalah link ke <a href="https://www.revou.com" target="_blank">RevoU</a></p>
+    <a href="images/download.png.html">Second HTML</a>
+    <a href="#Lorem">Go Lorem</a>
+
+    <h1>Form Contact Us</h1>
+    <form>
+        <label>Nama</label>
+        <input type="text" placeholder="Isi nama anda...">
+        <br/>
+        <label>Umur</label>
+        <input type="number" min="0" max="120" placeholder="19">
+        <br>
+        <label>Password</label>
+        <input type="password">
+        <br>
+        <label>Jenis Kelamin</label>
+        <input type="radio" value="male" name="jenis-kelamin">Laki-laki
+        <input type="radio" value="female" name="jenis-kelamin">Perempuan
+        <br>
+        <label>Makanan Favorit</label>
+        <select>
+            <option value="nasi">Nasi</option>
+            <option value="sate">Sate</option>
+            <option value="ayam">Ayam</option>
+            <option value="soto">Soto</option>
+            <option value="mie">Mie</option>
+        </select>
+        <br>
+        <label>Comment</label>
+        <br>
+        <textarea rows="5" cols="30" placeholder="Tulis komentar anda di sini..."></textarea>
+        <br>
+        <label>Hobi</label>
+        <input type="checkbox"/
+        >Saya setuju dengan
+        syarat dan ketentuan
+        <input type="submit" value="kirim">
+        
+        <button type="submit">Send</button>
+    </form>
+
+    <p id="Lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Integer fringilla libero a turpis viverra vehicula. 
+        Sed ac pellentesque ligula, ac pharetra justo. 
+        Donec ut erat vitae tortor accumsan convallis. 
+        Aenean ornare commodo purus sed semper. 
+        Sed fermentum et mi ac condimentum. Etiam sed sagittis ex, 
+        in imperdiet urna. 
+        Cras iaculis ante et purus molestie lacinia. 
+        Mauris id dolor et velit tempus imperdiet sit amet vel arcu. 
+        Class aptent taciti sociosqu ad litora torquent per conubia nostra, 
+        per inceptos himenaeos. 
+        Vivamus interdum venenatis quam. Fusce ullamcorper at arcu ut placerat. 
+        Nulla facilisi.
+    </p>
+</body>
+</html>
